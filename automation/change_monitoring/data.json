@@ -146,8 +146,8 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.example.yml",
-                "commit_hash": "43eeade79c6b5b01ed81c9378e2afd92e0bcdef8",
-                "commit_message": null
+                "commit_hash": "04992002b4c7ad8491284b0d18de2305b28fe804",
+                "commit_message": "Release v7 (#787)\n\n* chore: replace branch contents with Files API and extension\n\n* chore: remove browser extension\n\n* feat: integrate v7 frontend and unified deployment\n\n* feat: security audit\n\n* fix(uploads): enforce permissions on authenticated uploads\n\n* fix(uploads): check folder membership when saving files\n\n* fix(files): respect filename visibility in exports and search\n\n* fix(cache): bound revisions and ignore unknown collections\n\n* fix(files): hide folders after membership is revoked\n\n* fix(migration): preserve v6 filenames and randomize replacements\n\n* fix(preview): restore inline PDF previews for v7\n\n* chore: prepare repository for v7 release\n\n* fix(sharing): preserve v6 album links after upgrade\n\n* fix: address v7 release review findings\n\n---------\n\nCo-authored-by: iCrawl <buechler.noel@outlook.com>"
             }
         ]
     },
@@ -591,13 +591,13 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.app.yml",
-                "commit_hash": "14814643b8728fcb96d52ccbb2d371b532122747",
-                "commit_message": "feat!: replace python-on-whales with async Docker/Podman Engine API client (#271)\n\n## Summary\n\nReplaces python-on-whales and the bundled Docker CLI with a direct\nasynchronous Engine API client (`shared/runtime`, aiohttp) used by the\nagent, the backend and the self-update helper. Implements ADR 0002\n(`docs/adr/0002-async-runtime-api.md`).\n\n- Shared `RuntimeClient` over Unix sockets and TCP/HTTP(S), including\nsocket-proxy deployments and TLS client certificates\n(`DOCKER_TLS_VERIFY` / `DOCKER_CERT_PATH`).\n- API version negotiation via unversioned `/version`; Docker Engine\n25.0+ (API 1.44+), maximum tested API 1.48.\n- Separate Podman detection (`Podman Engine` component /\n`Libpod-API-Version`); the Docker version floor is not applied to\nPodman. Podman is accessed through its Docker-compatible API, as in 1.x.\n- Project-owned Pydantic runtime models replace library schemas.\n- Container recreation maps inspect data to Engine API create payloads\n(healthcheck, mounts and endpoint settings preserved as-is). Preflight\nruns in the backend before stop/remove, for both the new and the\nrollback config. Secondary networks are attached before start.\n- Update check works on both the classic and the containerd image store\n(Docker 29 default).\n- Logs/exec: frame demultiplexing only for non-TTY streams; exec reads\nthe stream to completion and requires a final exit code.\n- Image pull and Swarm service update forward `X-Registry-Auth` from\n`config.json` `auths` (incl. `identitytoken`). Swarm service update\nresolves the current image digest and preserves the full spec with\n`Version.Index`.\n- Backend checks agent compatibility before any update/recreate.\n- Self-update helper runs on the shared runtime client without backend\nimports; plan schema version 2.\n- Generic command execution API (`command_api`, `command_validator`)\nreplaced by typed operations.\n\n## Breaking changes and upgrade notes\n\n- **Manual upgrade from 1.x.** A 1.x app cannot self-update to 2.x; the\n2.x helper rejects 1.x plans before touching any container. Recreate the\napp container from `ghcr.io/quenary/tugtainer:2` and keep the\n`/tugtainer` volume; the database stays compatible.\n- **Coordinated agent upgrade.** Update every remote agent to\n`ghcr.io/quenary/tugtainer-agent:2` together with the app. The backend\nrefuses operations on incompatible (1.x) agents.\n- **Docker requirements.** Docker Engine 25.0+ (API 1.44+). Older\ndaemons are rejected.\n- **Podman.** Rootful and rootless sockets are supported through\n`DOCKER_HOST` or a mounted socket; there is no automatic rootless\ndetection and no fallback to the rootful socket. Swarm is Docker-only.\nContainers managed by Quadlet / podman-generated systemd units\n(`PODMAN_SYSTEMD_UNIT`, cidfile) are refused for update and self-update\ninstead of being recreated outside systemd; use `podman auto-update` for\nthem. Pod membership is not preserved (not exposed by the compatible\nAPI, as in 1.x).\n- **`DOCKER_HOST`.** Supported schemes: `unix://`, `tcp://`, `http://`,\n`https://`, with TLS client certificates via `DOCKER_TLS_VERIFY` /\n`DOCKER_CERT_PATH`. `ssh://` is not supported (it was not usable in 1.x\nimages either).\n- **Registry credentials.** `auths` entries in `config.json` (incl.\n`identitytoken`), as before. Docker credential helpers (`credsStore` /\n`credHelpers`) remain unsupported.\n- **Socket proxy permissions.** `VERSION`, `PING`, `INFO`, `CONTAINERS`,\n`IMAGES`, `NETWORKS`, `POST`; `ALLOW_LOGS` and start/stop/restart/pause\nflags as before; `EXEC` for update hooks; `SERVICES`, `TASKS`, `NODES`,\n`SWARM`, `DISTRIBUTION` for Swarm. See README.\n- **Images.** The app and agent images no longer contain the Docker CLI.\n\n## Removed\n\n- `python-on-whales` dependency, models, mocks and imports.\n- Docker CLI from `Dockerfile.app` and `Dockerfile.agent`.\n- Agent `command` API, `command_schemas`, `command_validator`,\n`filter_cli_safe_labels`.\n- `agent/unil/asyncall`.\n- CLI-era mappings, unreachable preflight checks and other dead code.\n\n## Testing\n\n- Unit: `pytest`, `ruff check`, `ruff format --check`, `mypy agent\nbackend shared`.\n- Integration (Playwright, CI on Docker 29 with the containerd image\nstore): container check/update with extended config fields, healthcheck\nhandling, extra networks, private registry authentication, self-update.\n- Not covered by automated tests: Podman (rootful/rootless), Swarm\nservice update.\n\n## Known limitations\n\n- Podman-specific settings that the Docker-compatible API cannot\nrepresent are rejected rather than translated; some mount options and\n`GwPriority` are refused on Podman until verified.\n- Podman and Swarm have no integration coverage yet.\n\nBREAKING CHANGE: Tugtainer 2.0 talks to the container runtime API\ndirectly and no longer ships the Docker CLI. Requires Docker Engine\n25.0+ (API 1.44+), a coordinated upgrade of the app and all agents to\n2.x, and manual recreation of the app container when upgrading from 1.x\n(self-update from 1.x is refused). Docker credential helpers and\n`ssh://` DOCKER_HOST are not supported.\nCloses #272 "
+                "commit_hash": "1dc86373a440eb705f420ce207eb586d65ce38e9",
+                "commit_message": "fix(runtime): recreate containers on Podman without changing Docker create\n"
             },
             {
                 "file_path": "docker-compose.agent.yml",
-                "commit_hash": "14814643b8728fcb96d52ccbb2d371b532122747",
-                "commit_message": "feat!: replace python-on-whales with async Docker/Podman Engine API client (#271)\n\n## Summary\n\nReplaces python-on-whales and the bundled Docker CLI with a direct\nasynchronous Engine API client (`shared/runtime`, aiohttp) used by the\nagent, the backend and the self-update helper. Implements ADR 0002\n(`docs/adr/0002-async-runtime-api.md`).\n\n- Shared `RuntimeClient` over Unix sockets and TCP/HTTP(S), including\nsocket-proxy deployments and TLS client certificates\n(`DOCKER_TLS_VERIFY` / `DOCKER_CERT_PATH`).\n- API version negotiation via unversioned `/version`; Docker Engine\n25.0+ (API 1.44+), maximum tested API 1.48.\n- Separate Podman detection (`Podman Engine` component /\n`Libpod-API-Version`); the Docker version floor is not applied to\nPodman. Podman is accessed through its Docker-compatible API, as in 1.x.\n- Project-owned Pydantic runtime models replace library schemas.\n- Container recreation maps inspect data to Engine API create payloads\n(healthcheck, mounts and endpoint settings preserved as-is). Preflight\nruns in the backend before stop/remove, for both the new and the\nrollback config. Secondary networks are attached before start.\n- Update check works on both the classic and the containerd image store\n(Docker 29 default).\n- Logs/exec: frame demultiplexing only for non-TTY streams; exec reads\nthe stream to completion and requires a final exit code.\n- Image pull and Swarm service update forward `X-Registry-Auth` from\n`config.json` `auths` (incl. `identitytoken`). Swarm service update\nresolves the current image digest and preserves the full spec with\n`Version.Index`.\n- Backend checks agent compatibility before any update/recreate.\n- Self-update helper runs on the shared runtime client without backend\nimports; plan schema version 2.\n- Generic command execution API (`command_api`, `command_validator`)\nreplaced by typed operations.\n\n## Breaking changes and upgrade notes\n\n- **Manual upgrade from 1.x.** A 1.x app cannot self-update to 2.x; the\n2.x helper rejects 1.x plans before touching any container. Recreate the\napp container from `ghcr.io/quenary/tugtainer:2` and keep the\n`/tugtainer` volume; the database stays compatible.\n- **Coordinated agent upgrade.** Update every remote agent to\n`ghcr.io/quenary/tugtainer-agent:2` together with the app. The backend\nrefuses operations on incompatible (1.x) agents.\n- **Docker requirements.** Docker Engine 25.0+ (API 1.44+). Older\ndaemons are rejected.\n- **Podman.** Rootful and rootless sockets are supported through\n`DOCKER_HOST` or a mounted socket; there is no automatic rootless\ndetection and no fallback to the rootful socket. Swarm is Docker-only.\nContainers managed by Quadlet / podman-generated systemd units\n(`PODMAN_SYSTEMD_UNIT`, cidfile) are refused for update and self-update\ninstead of being recreated outside systemd; use `podman auto-update` for\nthem. Pod membership is not preserved (not exposed by the compatible\nAPI, as in 1.x).\n- **`DOCKER_HOST`.** Supported schemes: `unix://`, `tcp://`, `http://`,\n`https://`, with TLS client certificates via `DOCKER_TLS_VERIFY` /\n`DOCKER_CERT_PATH`. `ssh://` is not supported (it was not usable in 1.x\nimages either).\n- **Registry credentials.** `auths` entries in `config.json` (incl.\n`identitytoken`), as before. Docker credential helpers (`credsStore` /\n`credHelpers`) remain unsupported.\n- **Socket proxy permissions.** `VERSION`, `PING`, `INFO`, `CONTAINERS`,\n`IMAGES`, `NETWORKS`, `POST`; `ALLOW_LOGS` and start/stop/restart/pause\nflags as before; `EXEC` for update hooks; `SERVICES`, `TASKS`, `NODES`,\n`SWARM`, `DISTRIBUTION` for Swarm. See README.\n- **Images.** The app and agent images no longer contain the Docker CLI.\n\n## Removed\n\n- `python-on-whales` dependency, models, mocks and imports.\n- Docker CLI from `Dockerfile.app` and `Dockerfile.agent`.\n- Agent `command` API, `command_schemas`, `command_validator`,\n`filter_cli_safe_labels`.\n- `agent/unil/asyncall`.\n- CLI-era mappings, unreachable preflight checks and other dead code.\n\n## Testing\n\n- Unit: `pytest`, `ruff check`, `ruff format --check`, `mypy agent\nbackend shared`.\n- Integration (Playwright, CI on Docker 29 with the containerd image\nstore): container check/update with extended config fields, healthcheck\nhandling, extra networks, private registry authentication, self-update.\n- Not covered by automated tests: Podman (rootful/rootless), Swarm\nservice update.\n\n## Known limitations\n\n- Podman-specific settings that the Docker-compatible API cannot\nrepresent are rejected rather than translated; some mount options and\n`GwPriority` are refused on Podman until verified.\n- Podman and Swarm have no integration coverage yet.\n\nBREAKING CHANGE: Tugtainer 2.0 talks to the container runtime API\ndirectly and no longer ships the Docker CLI. Requires Docker Engine\n25.0+ (API 1.44+), a coordinated upgrade of the app and all agents to\n2.x, and manual recreation of the app container when upgrading from 1.x\n(self-update from 1.x is refused). Docker credential helpers and\n`ssh://` DOCKER_HOST are not supported.\nCloses #272 "
+                "commit_hash": "1dc86373a440eb705f420ce207eb586d65ce38e9",
+                "commit_message": "fix(runtime): recreate containers on Podman without changing Docker create\n"
             }
         ]
     },
@@ -825,8 +825,8 @@
         "files_to_check": [
             {
                 "file_path": "docs/getting-started/docker.mdx",
-                "commit_hash": "a4f5eaa21e30736648600e115ecc87e27a5f6666",
-                "commit_message": "docs(docker): add cap-drop and security-opt to docker command (#3472)"
+                "commit_hash": "a60e1da63d94d28c417141ce49eeb25faaaf4b5a",
+                "commit_message": "docs(docker): update third-party mechanism recommendation (#3773)\n\nSigned-off-by: Ludovic Ortega <ludovic.ortega@adminafk.fr>"
             }
         ]
     },
@@ -873,8 +873,8 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "134fee1dd0e478c07d4bdbd26d788dc384d0d089",
-                "commit_message": "Add the Direct Connect (AirDC++) download backend, off by default (#142)"
+                "commit_hash": "aa4dd21974577a02b17934cad74292f0467ae684",
+                "commit_message": "Ready-to-run Compose onboarding and 1-click existing library import (#161)\n\n* Add ready-to-run Compose onboarding and 1-click existing library import\n\n- Add production compose.yaml (ND_MUSICFOLDER=/music/_default, auto-generated\n  SECRET_KEY, baked-in beets config, distroless /healthz check) and .env.example,\n  moving the source-build file to docker-compose.dev.yml.\n- Rewrite README.md for a 2-minute Quick Start and existing-library walkthrough,\n  and update docs (beets, configuration, upgrading, development, plugins,\n  direct-connect, mcp).\n- Add 1-click existing library import (Tag & Organize, Tag In-Place, Register\n  As-Is) with beets indexed_paths detection, chunked per-album processing,\n  symlink and CoW hardlink safety, durable SQLite batches/items with startup\n  recovery, WebSocket live progress, Settings/Home/Activity UI with MatchPicker\n  reuse, and 5 MCP tools.\n\n* Fix strict-mode E2E selector for Settings Library tab\n\nMatch the Library tab button with exact: true via openLibraryTab(page) so it does not collide with the new Import Existing Library button in FolderManager."
             }
         ]
     },
@@ -936,8 +936,8 @@
             },
             {
                 "file_path": ".env.example",
-                "commit_hash": "8489a00483e072e088e83dde9387a404a84fced2",
-                "commit_message": "perf: cap the image cache and run fewer, wider workers\n\ndownloaded art was kept in three unbounded-ish lru caches per worker (raw\nbytes, no ttl). it now lives in one ttl cache with a 24 mb budget, and the\nttl cache evicts in O(1). the docker image runs 2 workers x 16 threads with\nMALLOC_ARENA_MAX=2 and recycles workers every ~5000 requests. image and\nrender limits are raised so the totals stay the same.\n\nlocally: 250 -> 141 mb idle, 438 -> 237 mb after a burst of artwork requests\n"
+                "commit_hash": "92364177529a1a3e4fa7eae3db282fd873aaa22c",
+                "commit_message": "feat: admin dashboard with accounts, node stats, discord alerts and cluster checks\n\n- /admin now has usage, nodes, templates, accounts and settings tabs\n- admin accounts with invite links and owner, admin and reviewer roles\n- private per node stats: traffic, upstream apis, renders, load, io pressure\n- usage across nodes by service, template, client, country and device kind\n- template review shows more detail, sample switcher, notes and a decision log\n- discord webhook for submissions, reviews, warnings, errors and a daily summary\n- webhook and pings are set once and shared between nodes\n- cluster check compares version, code and shared settings between nodes\n- down peers get skipped for a bit and failed pushes are retried\n- docker images know their version\n- tests stop calling listenbrainz and writing into data/\n"
             }
         ]
     },
@@ -960,13 +960,13 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "9fefcefd494f93d122d5ece5e4c7276242674d85",
-                "commit_message": "Add Deezer + Spotify as choosable metadata catalogs\n\n- Deezer public API as default (no API key); optional Spotify with credentials\n- UI Catalog selector with localStorage; DEFAULT_METADATA_PROVIDER in .env\n- GET /api/metadata/providers; provider on search, download, album, reverse flows\n- Remove MusicBrainz; rebrand container/service to musikat where applicable\n- Docs and env.example updated\n\nMade-with: Cursor\n"
+                "commit_hash": "16f21791b8061973f5337c4eda3bb80f2d413f73",
+                "commit_message": "docs: slskd's peer port is needed, not just faster\n\nTested with a real slskd account: without port 50300 published, every\npeer failed with \"The wait timed out after 5000 milliseconds\"; with it\npublished, the FLAC came from the first peer in 36 s.\n"
             },
             {
                 "file_path": "backend/env.example",
-                "commit_hash": "8f5497472f8dbc0c9bc29b6500ff97f559a2c0a9",
-                "commit_message": "docs: refresh README; UI: Settings tab for catalog and download options\n\n- Rewrite README for multi-library Navidrome, env vars, and API summary\n- Document NAVIDROME_MUSIC_PATHS in env.example\n- Move catalog, download target, format/quality, auto-retry to Settings tab\n- Add tab styles and setupMainTabs(); keep download queue visible on both tabs\n\nMade-with: Cursor\n"
+                "commit_hash": "492106ee670d76701c36465cc07c2b94e9ea206a",
+                "commit_message": "feat: a saved download source for every download, with fallback you're told about\n\nSettings \u2192 \"Download from\" picks Soulseek, YouTube or SoundCloud (those\nset up on the server). The choice is saved on the server (app_settings\nin jobs.db), so it applies to every download: songs, albums, playlists,\nimports, followed artists, synced lists and failed downloads tried\nagain, until it is changed. Follows and retries no longer keep the\nsource they were created with. Default: DOWNLOAD_SOURCE, else Soulseek\nwhen set up, else YouTube. GET/PUT /api/settings.\n\nEach download tries the chosen source first, then the others in the\norder Soulseek, YouTube, SoundCloud. A song that came from another\nsource records {song, wanted, used, reason} on its job:\n- /api/download/status returns it as \"fallback\", album and playlist\n  status as \"fallbacks\";\n- the page shows a toast (\"Pixies - Vamos: not on Soulseek, downloaded\n  from YouTube\"), keeps the queue entry visible, and album downloads\n  say how many came from elsewhere;\n- a \"fallback\" notification (new NOTIFY_ON event, on by default) is\n  sent, collected per minute like failures.\n\nThe source picker stays a one-time override: the file picked there is\ndownloaded with no fallback. A request's \"source\" now means \"try this\nfirst\" rather than \"only this\", replacing the old \"Soulseek only\" and\n\"YouTube only\" options.\n"
             }
         ]
     },
@@ -1013,13 +1013,13 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "04ef59ebb14845dad6d646640686f1e8409c0b51",
-                "commit_message": "feat: stream tracks while they download"
+                "commit_hash": "1e0104d34c00d4782085885075543ec59bc2dd7e",
+                "commit_message": "feat: option to tag downloads with their MusicBrainz ids\n"
             },
             {
                 "file_path": ".env.example",
-                "commit_hash": "04ef59ebb14845dad6d646640686f1e8409c0b51",
-                "commit_message": "feat: stream tracks while they download"
+                "commit_hash": "1e0104d34c00d4782085885075543ec59bc2dd7e",
+                "commit_message": "feat: option to tag downloads with their MusicBrainz ids\n"
             }
         ]
     },
@@ -1042,8 +1042,8 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "23017f7e83bec1685bfc024e78d471c3468cc516",
-                "commit_message": null
+                "commit_hash": "7b1d6f9df984897d1adabbf095df69b6fc4ef867",
+                "commit_message": "add amd gpu, optional disable health checks, auto changelog,\n"
             }
         ]
     },
@@ -1290,8 +1290,8 @@
         "files_to_check": [
             {
                 "file_path": "deployment/docker/compose-files/docker-compose-postgres/docker-compose.yml",
-                "commit_hash": "5b39fceee87450c3ba906908f5eef75a5d43dc65",
-                "commit_message": "AI sidecar fixes\n"
+                "commit_hash": "4c4b6b846d16f12b20e76a34da830adba983904d",
+                "commit_message": "Keep private feeds private; let admins turn off search and people\n"
             }
         ]
     },
@@ -1326,8 +1326,8 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "0d919406470afc777734209e3188f40506e635e4",
-                "commit_message": "Update tag to v1.20.1\n\nLewis: May this revision serve well! <did:plc:3fwecdnvtcscjnrx2p4n7alz>\n"
+                "commit_hash": "da0248de7970dc3d111e5885fb77ecb7c56e752f",
+                "commit_message": "Update tag to v1.20.2\n\nLewis: May this revision serve well! <did:plc:3fwecdnvtcscjnrx2p4n7alz>\n"
             }
         ]
     },
