@@ -145,8 +145,8 @@
         "branch_override": null,
         "files_to_check": [
             {
-                "file_path": "docker-compose.example.yml",
-                "commit_hash": "04992002b4c7ad8491284b0d18de2305b28fe804",
+                "file_path": "docker/compose.yml",
+                "commit_hash": "73493b82d2fb55a979240abbb0b2c85b4d3409fa",
                 "commit_message": "Release v7 (#787)\n\n* chore: replace branch contents with Files API and extension\n\n* chore: remove browser extension\n\n* feat: integrate v7 frontend and unified deployment\n\n* feat: security audit\n\n* fix(uploads): enforce permissions on authenticated uploads\n\n* fix(uploads): check folder membership when saving files\n\n* fix(files): respect filename visibility in exports and search\n\n* fix(cache): bound revisions and ignore unknown collections\n\n* fix(files): hide folders after membership is revoked\n\n* fix(migration): preserve v6 filenames and randomize replacements\n\n* fix(preview): restore inline PDF previews for v7\n\n* chore: prepare repository for v7 release\n\n* fix(sharing): preserve v6 album links after upgrade\n\n* fix: address v7 release review findings\n\n---------\n\nCo-authored-by: iCrawl <buechler.noel@outlook.com>"
             }
         ]
@@ -872,8 +872,8 @@
         "branch_override": null,
         "files_to_check": [
             {
-                "file_path": "docker-compose.yml",
-                "commit_hash": "aa4dd21974577a02b17934cad74292f0467ae684",
+                "file_path": "compose.yaml",
+                "commit_hash": "e9aa372560ae7df556b4c14eb7f6e803af7423f7",
                 "commit_message": "Ready-to-run Compose onboarding and 1-click existing library import (#161)\n\n* Add ready-to-run Compose onboarding and 1-click existing library import\n\n- Add production compose.yaml (ND_MUSICFOLDER=/music/_default, auto-generated\n  SECRET_KEY, baked-in beets config, distroless /healthz check) and .env.example,\n  moving the source-build file to docker-compose.dev.yml.\n- Rewrite README.md for a 2-minute Quick Start and existing-library walkthrough,\n  and update docs (beets, configuration, upgrading, development, plugins,\n  direct-connect, mcp).\n- Add 1-click existing library import (Tag & Organize, Tag In-Place, Register\n  As-Is) with beets indexed_paths detection, chunked per-album processing,\n  symlink and CoW hardlink safety, durable SQLite batches/items with startup\n  recovery, WebSocket live progress, Settings/Home/Activity UI with MatchPicker\n  reuse, and 5 MCP tools.\n\n* Fix strict-mode E2E selector for Settings Library tab\n\nMatch the Library tab button with exact: true via openLibraryTab(page) so it does not collide with the new Import Existing Library button in FolderManager."
             }
         ]
