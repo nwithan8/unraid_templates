@@ -6,13 +6,13 @@
         "files_to_check": [
             {
                 "file_path": "docker/docker-compose.yml",
-                "commit_hash": "9453c028419995eeaeb3281cc8012357e05aaf0a",
-                "commit_message": "chore: bump default Redis image to 8-alpine (#3882)\n"
+                "commit_hash": "fc081a7afd1e76e5a2b42c96a44151b8c6232ea6",
+                "commit_message": "Share Atlas and ChibiGeo defaults across matching and geocoding\n\nResolve each integration from explicit settings before inheriting a connection. Keep shared keys scoped to ChibiGeo, save host and credential changes together and preserve independent HTTPS controls. Document and test the geocoding opt-out.\n"
             },
             {
                 "file_path": "docker/.env.example",
-                "commit_hash": "1991bac803dfae50e93a381542fc5da263dc6846",
-                "commit_message": "feat: run every 1.18 recalculation automatically after the upgrade\n\nPast visits are re-detected for every user, tracks from the last 12 months that bridged another tracker are cut at the handoff, and months with flights refresh the monthly and yearly digests the user already has. SKIP_VISITS_FLEET_REDETECT skips the visit re-detection on constrained installs.\n"
+                "commit_hash": "fc081a7afd1e76e5a2b42c96a44151b8c6232ea6",
+                "commit_message": "Share Atlas and ChibiGeo defaults across matching and geocoding\n\nResolve each integration from explicit settings before inheriting a connection. Keep shared keys scoped to ChibiGeo, save host and credential changes together and preserve independent HTTPS controls. Document and test the geocoding opt-out.\n"
             }
         ]
     },
@@ -146,8 +146,8 @@
         "files_to_check": [
             {
                 "file_path": "docker/compose.yml",
-                "commit_hash": "73493b82d2fb55a979240abbb0b2c85b4d3409fa",
-                "commit_message": "Release v7 (#787)\n\n* chore: replace branch contents with Files API and extension\n\n* chore: remove browser extension\n\n* feat: integrate v7 frontend and unified deployment\n\n* feat: security audit\n\n* fix(uploads): enforce permissions on authenticated uploads\n\n* fix(uploads): check folder membership when saving files\n\n* fix(files): respect filename visibility in exports and search\n\n* fix(cache): bound revisions and ignore unknown collections\n\n* fix(files): hide folders after membership is revoked\n\n* fix(migration): preserve v6 filenames and randomize replacements\n\n* fix(preview): restore inline PDF previews for v7\n\n* chore: prepare repository for v7 release\n\n* fix(sharing): preserve v6 album links after upgrade\n\n* fix: address v7 release review findings\n\n---------\n\nCo-authored-by: iCrawl <buechler.noel@outlook.com>"
+                "commit_hash": "8902e0e111c568c434f6dfd22c001a860297ed82",
+                "commit_message": "feat: add admin-only notifications and customizable webhook payloads (#843)\n\n* feat: add admin-only webhook notifications\n\n* feat: add seven notification providers and optional event details\n\n* revert: keep notification provider expansion API-only\n\n* feat: add Mattermost and templates to API-only notifications\n\n* feat: support custom JSON bodies for generic webhooks\n\n---------\n\nCo-authored-by: Kana <heyitspitu@gmail.com>"
             }
         ]
     },
@@ -336,8 +336,8 @@
             },
             {
                 "file_path": ".env.sample",
-                "commit_hash": "3cfe55ea4a6854c502d3505301f9758edb4409a6",
-                "commit_message": "feat(tables): add sortable Checked column and quick-add toggle setting\n"
+                "commit_hash": "db238649911fdff70b1242e96c4fed61c862f1fc",
+                "commit_message": "fix(retired): point back at the original sheet, the list moved back (#207)\n"
             }
         ]
     },
@@ -483,8 +483,8 @@
         "files_to_check": [
             {
                 "file_path": "auth-portal-full-stack-dev_docker-compose.yml",
-                "commit_hash": "53be013c7683af728921c028a171855ebb69fa36",
-                "commit_message": "chore(release): prepare v2.0.7 security maintenance (#180)\n\n* chore: update dependencies and security tooling\n\n* docs: clarify maintenance and release version boundaries\n\n* chore(release): prepare v2.0.7"
+                "commit_hash": "f9e351110a5dda68f4de526677fc7e76fe1e89b9",
+                "commit_message": "v2.0.8 security maintenance release and refresh dependencies (#189)\n\n* fix(deps): address five Go advisories and refresh hardened images and CI tools\n\n* chore(release): prepare v2.0.8 and update PostgreSQL 15 development pin\n\n* fix(postgres): run as UID 999 without gosu on an internal network\n\n* ci(postgres): gate fixable findings and test upgrade, restore and rollback\n\n* docs(postgres): record scanner differences, remaining risk and deployment prerequisites\n\n* fix(postgres): limit copied runtime paths and name test query parameters\n\n* fix(compose): align deployment templates and validate release settings in CI\n\n* fix(ci): use fixed Docker CLI locations for template checks\n\n* fix(compose): make PostgreSQL hardening opt-in and test documented v2.0.7 upgrade paths\n\n* fix(release): validate reviewed release notes and document rehearsal results\n\n* fix(release): verify backported musl fixes and gate both architectures with Grype\n\n* chore: remove unused Claude Code ignore rule"
             }
         ]
     },
@@ -873,8 +873,8 @@
         "files_to_check": [
             {
                 "file_path": "compose.yaml",
-                "commit_hash": "e9aa372560ae7df556b4c14eb7f6e803af7423f7",
-                "commit_message": "Ready-to-run Compose onboarding and 1-click existing library import (#161)\n\n* Add ready-to-run Compose onboarding and 1-click existing library import\n\n- Add production compose.yaml (ND_MUSICFOLDER=/music/_default, auto-generated\n  SECRET_KEY, baked-in beets config, distroless /healthz check) and .env.example,\n  moving the source-build file to docker-compose.dev.yml.\n- Rewrite README.md for a 2-minute Quick Start and existing-library walkthrough,\n  and update docs (beets, configuration, upgrading, development, plugins,\n  direct-connect, mcp).\n- Add 1-click existing library import (Tag & Organize, Tag In-Place, Register\n  As-Is) with beets indexed_paths detection, chunked per-album processing,\n  symlink and CoW hardlink safety, durable SQLite batches/items with startup\n  recovery, WebSocket live progress, Settings/Home/Activity UI with MatchPicker\n  reuse, and 5 MCP tools.\n\n* Fix strict-mode E2E selector for Settings Library tab\n\nMatch the Library tab button with exact: true via openLibraryTab(page) so it does not collide with the new Import Existing Library button in FolderManager."
+                "commit_hash": "3c0540dabe02327cdba4dab22659722547b24671",
+                "commit_message": "Prepare bundled services at startup and exercise a fresh Compose installation\n"
             }
         ]
     },
@@ -965,8 +965,8 @@
             },
             {
                 "file_path": "backend/env.example",
-                "commit_hash": "492106ee670d76701c36465cc07c2b94e9ea206a",
-                "commit_message": "feat: a saved download source for every download, with fallback you're told about\n\nSettings \u2192 \"Download from\" picks Soulseek, YouTube or SoundCloud (those\nset up on the server). The choice is saved on the server (app_settings\nin jobs.db), so it applies to every download: songs, albums, playlists,\nimports, followed artists, synced lists and failed downloads tried\nagain, until it is changed. Follows and retries no longer keep the\nsource they were created with. Default: DOWNLOAD_SOURCE, else Soulseek\nwhen set up, else YouTube. GET/PUT /api/settings.\n\nEach download tries the chosen source first, then the others in the\norder Soulseek, YouTube, SoundCloud. A song that came from another\nsource records {song, wanted, used, reason} on its job:\n- /api/download/status returns it as \"fallback\", album and playlist\n  status as \"fallbacks\";\n- the page shows a toast (\"Pixies - Vamos: not on Soulseek, downloaded\n  from YouTube\"), keeps the queue entry visible, and album downloads\n  say how many came from elsewhere;\n- a \"fallback\" notification (new NOTIFY_ON event, on by default) is\n  sent, collected per minute like failures.\n\nThe source picker stays a one-time override: the file picked there is\ndownloaded with no fallback. A request's \"source\" now means \"try this\nfirst\" rather than \"only this\", replacing the old \"Soulseek only\" and\n\"YouTube only\" options.\n"
+                "commit_hash": "c3af1fba48247428a6169cafa8c2fa59fec3027f",
+                "commit_message": "Optional accounts; only the admin account can add music to the Navidrome library\n"
             }
         ]
     },
@@ -1013,13 +1013,13 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "1e0104d34c00d4782085885075543ec59bc2dd7e",
-                "commit_message": "feat: option to tag downloads with their MusicBrainz ids\n"
+                "commit_hash": "ad118d2b676ea78e973f27a4dfb6b67e572fcd32",
+                "commit_message": "feat: let radios use only the provider's songs\n"
             },
             {
                 "file_path": ".env.example",
-                "commit_hash": "1e0104d34c00d4782085885075543ec59bc2dd7e",
-                "commit_message": "feat: option to tag downloads with their MusicBrainz ids\n"
+                "commit_hash": "ad118d2b676ea78e973f27a4dfb6b67e572fcd32",
+                "commit_message": "feat: let radios use only the provider's songs\n"
             }
         ]
     },
@@ -1189,13 +1189,13 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "1ad62563bd4c0b6a3610bca979f50d8918b241ed",
-                "commit_message": "fix: harden self-hosted Facet and complete public and admin workflows (#521)\n\nEnforce public/private and purchase boundaries, keep self-hosted courses free, and require operator SMTP for all email. Make newsletter progress durable and resumable, repair authentication and recovery flows, update dependencies, improve public/admin UX, and rewrite the documentation.\n\nValidated with the full backend race and security suites, 256 production browser/API checks, both architecture builds, migration/upgrade probes, and a clean review of the final PR head."
+                "commit_hash": "57ad83f2d74423fe6be133e2ae11f32d877fafaa",
+                "commit_message": "fix: simplify Facet editors and correct self-hosting guidance (#548)\n\nSplit the course editor and public handlers, share section and link logic, and remove unused frontend code. Check Go formatting and reject new frontend lint warnings.\n\nCorrect login and backup guidance. Refresh the frontend lockfile, Debian runtime packages and both Go builds to clear the dependency and image scans."
             },
             {
                 "file_path": ".env.example",
-                "commit_hash": "23cb9cf74ba9a6ae7be2168f75ec2b7226b08c05",
-                "commit_message": "feat: improve self-hosted publishing, reliability and product UX (#522)\n\nPreserve edits and publication boundaries through failed reads, uncertain writes and shared-page access. Improve standalone Facet guidance, navigation, accessibility, courses, operator SMTP, request privacy and documentation.\n\nValidated with the complete backend race suite, 622 frontend checks, both image architectures and production-image SMTP, responsive, log privacy and backup/restore probes."
+                "commit_hash": "57ad83f2d74423fe6be133e2ae11f32d877fafaa",
+                "commit_message": "fix: simplify Facet editors and correct self-hosting guidance (#548)\n\nSplit the course editor and public handlers, share section and link logic, and remove unused frontend code. Check Go formatting and reject new frontend lint warnings.\n\nCorrect login and backup guidance. Refresh the frontend lockfile, Debian runtime packages and both Go builds to clear the dependency and image scans."
             }
         ]
     },
@@ -1362,8 +1362,8 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "2d13e1d0bcf2c280f1664411668462ec9d996282",
-                "commit_message": "Single sign-on with any OpenID Connect provider (#2)\n\n* feat(auth): single sign-on with any OpenID Connect provider\n\nBackground:\nZettelrobbe has a single administrator account with a local password.\nOperators running an identity provider (Authentik, Authelia, Keycloak, ...)\nwant to sign in through it instead of keeping yet another password.\nRequested in admonstrator/zettelrobbe#320 and #259.\n\nChanges:\n- New services/oidcService.js and routes/oidc.js: standard authorization\n  code flow with PKCE (S256), state and nonce via openid-client. Endpoints,\n  keys and token endpoint auth methods come from discovery; nothing is\n  provider-specific. Tolerates a trailing-slash issuer mismatch and a full\n  discovery URL as OIDC_ISSUER_URL.\n- One account, no user logic: the identity whose e-mail claim equals\n  OIDC_ADMIN_EMAIL (case-insensitive) signs in as the administrator. No\n  provisioning, no group handling; access is restricted at the provider.\n- OIDC_ADMIN_EMAIL is required. With OIDC_ENABLED=yes but an incomplete\n  configuration, SSO stays off and startup logs what is missing.\n- Login form: an \"or\" divider and an SSO button, customizable with\n  OIDC_BUTTON_TEXT, OIDC_BUTTON_ICON, OIDC_BUTTON_COLOR and\n  OIDC_BUTTON_TEXT_COLOR (colours and icon URLs are validated).\n- OIDC_CLIENT_SECRET is masked in settings and logs; OIDC_* keys are part\n  of the env export.\n- docs/sso-oidc.md: configuration, provider examples, button customization,\n  security notes and troubleshooting. README and docker-compose.yml point\n  to it. OpenAPI regenerated for the two new routes.\n\nTesting:\n- tests/test-oidc-sso.js (29 checks) against a fake Authentik-like\n  provider: happy path, refusals (state, missing transaction, provider\n  error, other e-mail), token separation, auth methods, issuer spelling,\n  button customization and helper validation.\n- node scripts/run-tests.js --all: 111 passed, 6 skipped (need a running\n  server), 1 failed (changelog-releases, fails on main too).\n- Login page rendered in Chromium with default and customized button.\n- eslint, prettier and stylelint clean on changed files.\n\nImpact:\nOff by default. Password login is unchanged and keeps working with SSO\nenabled. New dependency: openid-client (loaded only when SSO is used).\n\nUpstream Status:\nNot submitted upstream yet.\n\nCo-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LYo842vZsjeyzKRLQuLqwX\n\n* fix(auth): reject an OIDC_REDIRECT_URI without scheme\n\nBackground:\nA redirect URI configured without its scheme\n(paperless-ai.example.com/auth/oidc/callback) was sent to the provider\nverbatim. Authentik rejected it with a generic \"Redirect URI Error\",\nwhich gave no hint at the cause. Seen on a real Authentik setup.\n\nChanges:\n- getConfigErrors() requires OIDC_REDIRECT_URI, when set, to be an\n  absolute http(s) URL. Otherwise SSO stays off and the startup log\n  names the setting.\n- docs/sso-oidc.md troubleshooting mentions the scheme.\n\nTesting:\n- tests/test-oidc-sso.js: new check, 30 passed.\n- eslint and prettier clean on changed files.\n\nImpact:\nOnly affects misconfigured installs, which now fail visibly at startup\ninstead of at the provider."
+                "commit_hash": "eb26d24d962d21036dca0eed1e23b889a8f03782",
+                "commit_message": "Sign in with passkeys and through Cloudflare Access\n\nBackground:\nSigning in needed the password and, with MFA on, the code from the app.\nTwo more ways were asked for: passkeys, and Cloudflare Access in front of\nZettelrobbe taking over the sign-in by checking the Access token.\nDecisions E42 (passkeys) and E43 (Cloudflare Access) record the scope.\n\nChanges:\n- Passkeys (E42): new table passkeys (migration v20), services/\n  passkeyService.js on @simplewebauthn/server, routes/passkeys.js.\n  POST /auth/passkey/options and /auth/passkey/verify sign in without\n  password and code (discoverable credentials, user verification\n  required); the challenge lives on the server, is tied to the browser\n  by a short-lived cookie and is used once. /auth/passkey joins the\n  public routes. GET/POST /api/settings/passkeys, POST .../options and\n  DELETE .../:id manage them in a signed-in session; adding one asks for\n  the current password. The relying party is the host the browser sees.\n- Login page: \"Sign in with a passkey\" once a passkey exists (module\n  login-passkey). Settings > Account: a Passkeys section (module\n  settings-passkeys). Both share modules/webauthn.js.\n- Cloudflare Access (E43): CF_ACCESS_ENABLED, CF_ACCESS_TEAM_DOMAIN and\n  CF_ACCESS_AUD in the settings catalogue and a new settings topic.\n  services/cloudflareAccessService.js verifies Cf-Access-Jwt-Assertion\n  (RS256, issuer = team domain, audience = AUD tag, expiry) against the\n  team's certs, cached for an hour and refetched for an unknown key at\n  most once a minute. GET /login signs a valid token in to the one\n  account and skips the MFA step; without a token the page stays, a bad\n  token shows an error. GET /logout behind Access redirects to\n  /cdn-cgi/access/logout.\n- OpenAPI annotations and spec, route table and settings golden\n  fixtures, README and docker-compose.yml examples.\n\nTesting:\n- new tests passkeys (software ES256 authenticator through the real\n  WebAuthn verification: add, sign in, replay, missing cookie, wrong\n  purpose, forged signature, other origin and RP, unknown key, removal)\n  and cloudflare-access (valid token, wrong audience/issuer/key/alg,\n  expired, unknown kid, key cache, switched off, logout)\n- node scripts/run-tests.js --all: 196 passed, 6 skipped (need a server)\n- eslint and prettier on the changed files, npm run typecheck,\n  npm run lint:css\n- not tried in a real browser or behind a real Cloudflare Access app\n\nImpact:\nNothing changes until a passkey is added or CF_ACCESS_ENABLED=yes is set.\nPassword and OIDC sign-in work as before.\n\nUpstream Status:\nNot applicable (fork-only feature).\n"
             }
         ]
     },
