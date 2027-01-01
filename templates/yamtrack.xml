@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/template_schema.xsd template_schema.xsd">
+<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://codeberg.org/nwithan8/unraid_templates/raw/branch/main/templates/template_schema.xsd template_schema.xsd">
     <Name>Yamtrack</Name>
     <Repository>ghcr.io/fuzzygrim/yamtrack</Repository>
     <Registry>https://github.com/fuzzygrim/Yamtrack/pkgs/container/yamtrack</Registry>
@@ -24,7 +24,7 @@
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/yamtrack-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/yamtrack.xml</TemplateURL>
     <Maintainer>
-        <WebPage>https://github.com/nwithan8</WebPage>
+        <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
     <Requires>
         Requires a separate Redis server.

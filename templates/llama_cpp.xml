@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/template_schema.xsd template_schema.xsd">
+<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://codeberg.org/nwithan8/unraid_templates/raw/branch/main/templates/template_schema.xsd template_schema.xsd">
     <Name>llama.cpp</Name>
     <Repository>ghcr.io/ggml-org/llama.cpp:full</Repository>
     <Registry>ghcr.io/ggml-org/llama.cpp</Registry>
@@ -90,7 +90,7 @@
     <Banner>https://user-images.githubusercontent.com/1991296/230134379-7181e485-c521-4d23-a0d6-f7b3b61ba524.png</Banner>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/llama_cpp.xml</TemplateURL>
     <Maintainer>
-        <WebPage>https://github.com/nwithan8</WebPage>
+        <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
     <Requires>
         The image for this container is several gigabytes. If you receive a "no space left on device" warning during installation, please increase the vDisk size in your Docker settings. &#xD;

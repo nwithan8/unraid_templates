@@ -21,7 +21,7 @@
     <Icon>https://raw.githubusercontent.com/gaseous-project/gaseous-server/refs/heads/main/logo.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/hasheous.xml</TemplateURL>
     <Maintainer>
-        <WebPage>https://github.com/nwithan8</WebPage>
+        <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
     <Changes>
         ### 2025-07-14

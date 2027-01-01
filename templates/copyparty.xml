@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/template_schema.xsd template_schema.xsd">
+<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://codeberg.org/nwithan8/unraid_templates/raw/branch/main/templates/template_schema.xsd template_schema.xsd">
     <Name>copyparty</Name>
     <Repository>copyparty/ac:latest</Repository>
     <Registry>https://hub.docker.com/r/copyparty/ac</Registry>
@@ -37,7 +37,7 @@
     <Screenshot>https://user-images.githubusercontent.com/241032/118192791-fb31fe00-b446-11eb-9647-898ea8efc1f7.png</Screenshot>
     <Screenshot>https://user-images.githubusercontent.com/241032/221445946-1e328e56-8c5b-44a9-8b9f-dee84d942535.png</Screenshot>
     <Maintainer>
-        <WebPage>https://github.com/nwithan8</WebPage>
+        <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
     <Changes>
         ### 2025-07-29

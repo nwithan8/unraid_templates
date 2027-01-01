@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 
-<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/template_schema.xsd ../template_schema.xsd">
+<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://codeberg.org/nwithan8/unraid_templates/raw/branch/main/templates/template_schema.xsd ../template_schema.xsd">
     <Name>AppTitle</Name>
     <Repository>author/container:latest</Repository>
     <Registry>https://hub.docker.com/r/author/container</Registry>
@@ -37,7 +37,7 @@
     <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/dummy_screenshot_2.png</Screenshot>
     <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/dummy_screenshot_3.png</Screenshot>
     <Maintainer>
-        <WebPage>https://github.com/nwithan8</WebPage>
+        <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
     <Changes>
         ### 2025-01-01

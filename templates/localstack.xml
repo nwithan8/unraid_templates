@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/template_schema.xsd template_schema.xsd">
+<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://codeberg.org/nwithan8/unraid_templates/raw/branch/main/templates/template_schema.xsd template_schema.xsd">
     <Name>LocalStack</Name>
     <Repository>localstack/localstack:latest</Repository>
     <Registry>https://hub.docker.com/r/localstack/localstack</Registry>
@@ -20,7 +20,7 @@
     <Icon>https://cdn.prod.website-files.com/6539036f80ddc9e9a467134e/681e4d77a183f92570e14555_localstack-logo.svg</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/localstack.xml</TemplateURL>
     <Maintainer>
-        <WebPage>https://github.com/nwithan8</WebPage>
+        <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
     <Changes>
         ### 2025-07-30

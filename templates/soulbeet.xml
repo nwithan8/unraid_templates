@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/template_schema.xsd template_schema.xsd">
+<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://codeberg.org/nwithan8/unraid_templates/raw/branch/main/templates/template_schema.xsd template_schema.xsd">
     <Name>Soulbeet</Name>
     <Repository>docccccc/soulbeet:master</Repository>
     <Registry>https://hub.docker.com/r/docccccc/soulbeet</Registry>
@@ -23,7 +23,7 @@
     <Screenshot>https://raw.githubusercontent.com/terry90/soulbeet/refs/heads/master/screenshots/search.png</Screenshot>
     <Screenshot>https://raw.githubusercontent.com/terry90/soulbeet/refs/heads/master/screenshots/settings.png</Screenshot>
     <Maintainer>
-        <WebPage>https://github.com/nwithan8</WebPage>
+        <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
     <Changes>
         ### 2026-03-22

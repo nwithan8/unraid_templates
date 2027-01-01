@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/template_schema.xsd template_schema.xsd">
+<Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://codeberg.org/nwithan8/unraid_templates/raw/branch/main/templates/template_schema.xsd template_schema.xsd">
     <Name>MeTube</Name>
     <Repository>ghcr.io/alexta69/metube:latest</Repository>
     <Registry>ghcr.io/alexta69/metube</Registry>
@@ -22,7 +22,7 @@
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/metube.xml</TemplateURL>
     <Screenshot>https://raw.githubusercontent.com/alexta69/metube/master/screenshot.gif</Screenshot>
     <Maintainer>
-        <WebPage>https://github.com/nwithan8</WebPage>
+        <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
     <Changes>
         ### 2027-01-01
