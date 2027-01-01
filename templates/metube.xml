@@ -25,6 +25,10 @@
         <WebPage>https://github.com/nwithan8</WebPage>
     </Maintainer>
     <Changes>
+        ### 2027-01-01
+
+        Fix file permissions
+
         ### 2025-01-06
 
         Initial release
@@ -54,4 +58,7 @@
     <Config Name="YTDL Options" Target="YTDL_OPTIONS" Default="{}" Description="Additional options to pass to youtube-dl" Type="Variable" Display="advanced-hide" Required="false" Mask="false">{}</Config>
     <Config Name="YTDL Options File" Target="YTDL_OPTIONS_FILE" Default="" Description="Path to a file containing additional options to pass to youtube-dl" Type="Variable" Display="advanced-hide" Required="false" Mask="false"/>
     <Config Name="Robots.txt File" Target="ROBOTS_TXT" Default="" Description="Path to a file containing the robots.txt content" Type="Variable" Display="advanced-hide" Required="false" Mask="false"/>
+    <Config Name="PUID" Target="PUID" Default="099" Description="" Type="Variable" Display="advanced" Required="true" Mask="false">099</Config>
+    <Config Name="PGID" Target="PGID" Default="100" Description="" Type="Variable" Display="advanced" Required="true" Mask="false">100</Config>
+    <Config Name="UMASK" Target="UMASK" Default="022" Description="" Type="Variable" Display="advanced" Required="true" Mask="false">022</Config>
 </Container>
