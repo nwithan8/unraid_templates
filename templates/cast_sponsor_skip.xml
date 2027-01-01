@@ -21,7 +21,7 @@
     <Beta>False</Beta>
     <Category>MediaApp:Video Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>youtube ad skip sponsor sponsorblock cast chromecast google android streaming tv</ExtraSearchTerms>
-    <Icon>https://raw.githubusercontent.com/gabe565/CastSponsorSkip/main/assets/icon.svg</Icon>
+    <Icon>https://raw.githubusercontent.com/gabe565/CastSponsorSkip/main/assets/icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/cast_sponsor_skip.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://github.com/nwithan8</WebPage>
