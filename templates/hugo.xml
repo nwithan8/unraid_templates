@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <Container version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/template_schema.xsd template_schema.xsd">
     <Name>Hugo</Name>
-    <Repository>klakegg/hugo:latest</Repository>
-    <Registry>https://hub.docker.com/r/klakegg/hugo</Registry>
+    <Repository>floryn90/hugo:latest</Repository>
+    <Registry>https://hub.docker.com/r/floryn90/hugo</Registry>
     <Branch>
         <Tag>latest</Tag>
         <TagDescription>Latest stable release</TagDescription>
@@ -10,7 +10,7 @@
     <Network>bridge</Network>
     <WebUI>http://[IP]:[PORT:1313]</WebUI>
     <Privileged>false</Privileged>
-    <Support>https://github.com/klakegg/docker-hugo/issues</Support>
+    <Support>https://github.com/floryn90/docker-hugo/issues</Support>
     <Project>https://gohugo.io/</Project>
     <Overview>
         Run a Hugo open-source static site generator.
@@ -23,6 +23,10 @@
         <WebPage>https://github.com/nwithan8</WebPage>
     </Maintainer>
     <Changes>
+        ### 2027-01-01
+
+        Update repo to maintained fork
+
         ### 2024-10-01
 
         Initial release
