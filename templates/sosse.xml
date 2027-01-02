@@ -20,15 +20,14 @@
     <ExtraSearchTerms>web archive search engine crawler selenium python</ExtraSearchTerms>
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/sosse-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/sosse.xml</TemplateURL>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/search.png</Screenshot>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/guide_download_archive_html.png</Screenshot>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/archive_download.png</Screenshot>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/analytics.png</Screenshot>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/tags_filter.png</Screenshot>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/history.png</Screenshot>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/crawl_queue.png</Screenshot>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/crawl_policy_decision_no_hilight.png</Screenshot>
-    <Screenshot>https://sosse.readthedocs.io/en/stable/_images/browsable_home.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/sosse-screenshot.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/sosse-screenshot-2.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/sosse-screenshot-3.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/sosse-screenshot-4.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/sosse-screenshot-5.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/sosse-screenshot-6.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/sosse-screenshot-7.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/sosse-screenshot-8.png</Screenshot>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>

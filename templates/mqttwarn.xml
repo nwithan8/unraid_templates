@@ -17,7 +17,7 @@
     <Beta>False</Beta>
     <Category>HomeAutomation: Network:Messenger MediaApp:Other Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>mqtt topic notifications pluggable services smart home automation</ExtraSearchTerms>
-    <Icon>https://mqttwarn.readthedocs.io/en/latest/_static/mqttwarn-logo.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/mqttwarn-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/mqttwarn.xml</TemplateURL>
     <Screenshot>https://raw.githubusercontent.com/mqtt-tools/mqttwarn/main/assets/google-definition.jpg</Screenshot>
     <Screenshot>https://raw.githubusercontent.com/mqtt-tools/mqttwarn/main/assets/mqttwarn.png</Screenshot>

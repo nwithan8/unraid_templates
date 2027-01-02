@@ -21,7 +21,6 @@
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/erugo-icon.png</Icon>
     <Banner>https://erugo.app/content/images/2025/03/erugo-site-logo-1.png</Banner>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/erugo.xml</TemplateURL>
-    <Screenshot>https://erugo.app/content/images/size/w1075h650/2025/03/CyberNeon-1.png</Screenshot>
     <Screenshot>https://raw.githubusercontent.com/ErugoOSS/Erugo/main/.github/images/screenshots/main-screen-with-files.png</Screenshot>
     <Screenshot>https://raw.githubusercontent.com/ErugoOSS/Erugo/main/.github/images/screenshots/main-screen-with-password-form.png</Screenshot>
     <Screenshot>https://raw.githubusercontent.com/ErugoOSS/Erugo/main/.github/images/screenshots/main-screen-with-reverse-share-req.png</Screenshot>

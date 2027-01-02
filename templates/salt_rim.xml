@@ -24,9 +24,9 @@
     <ExtraSearchTerms>bar assistant cocktail drink recipe cache salt rim</ExtraSearchTerms>
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/bar-assistant-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/salt_rim.xml</TemplateURL>
-    <Screenshot>https://barassistant.app/img/cocktails.png</Screenshot>
-    <Screenshot>https://barassistant.app/img/details.png</Screenshot>
-    <Screenshot>https://barassistant.app/img/shelf.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/barassistant-screenshot-1.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/barassistant-screenshot-2.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/barassistant-screenshot-3.png</Screenshot>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>

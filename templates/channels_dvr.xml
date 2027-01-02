@@ -11,7 +11,7 @@
     <Beta>False</Beta>
     <Category>MediaApp:Video MediaServer:Video Other: Tools: Status:Stable</Category>
     <ExtraSearchTerms>iOS Android TV app</ExtraSearchTerms>
-    <Icon>https://getchannels.com/assets/img/avatar-120.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/channels_dvr-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/channels_dvr.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

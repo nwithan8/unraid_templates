@@ -20,7 +20,7 @@
     <Beta>False</Beta>
     <Category>MediaApp:Other Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>openstreetmap geocoding reverse geocoding map world pbf OSM address data</ExtraSearchTerms>
-    <Icon>https://nominatim.openstreetmap.org/ui/theme/logo.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/nominatim-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/nominatim.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

@@ -22,7 +22,7 @@
     <Beta>False</Beta>
     <Category>Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>ical dav caldav calendar share protocol nextcloud google icloud radicale agendav</ExtraSearchTerms>
-    <Icon>https://davical.org/images/logo.gif</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/davical-icon.gif</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/davical.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

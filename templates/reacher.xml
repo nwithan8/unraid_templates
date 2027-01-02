@@ -17,7 +17,7 @@
     <Beta>False</Beta>
     <Category>Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>email check tool smtp imap pop3</ExtraSearchTerms>
-    <Icon>https://reacher.email/img/reacher-64.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/reacher-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/reacher.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

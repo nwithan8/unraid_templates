@@ -24,7 +24,7 @@
     <ExtraSearchTerms>tracker media fitness video games music podcasts anime manga download books movies shows tv series audiobooks twitch itunes tmdb server audible mal anilist google</ExtraSearchTerms>
     <Icon>https://raw.githubusercontent.com/IgnisDa/ryot/refs/heads/main/libs/assets/icon-512x512.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/ryot.xml</TemplateURL>
-    <Screenshot>https://ryot.io/cta-image.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/ryot-screenshot.png</Screenshot>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>

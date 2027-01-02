@@ -17,7 +17,7 @@
     <Beta>False</Beta>
     <Category>Cloud: Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>ci cd aws amazon web services cloud emulator localstack snowflake infrastructure code iac simulator s3 ec2 environment local stack</ExtraSearchTerms>
-    <Icon>https://cdn.prod.website-files.com/6539036f80ddc9e9a467134e/681e4d77a183f92570e14555_localstack-logo.svg</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/shared-localstack-logo-icon.svg</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/localstack.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

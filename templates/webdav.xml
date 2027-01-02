@@ -18,7 +18,7 @@
     <Beta>False</Beta>
     <Category>MediaServer:Other Network: Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>apache webdav server web files</ExtraSearchTerms>
-    <Icon>https://debrid-link.com/screen/webdav_logo.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/webdav-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/webdav.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

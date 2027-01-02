@@ -18,7 +18,7 @@
     <Beta>False</Beta>
     <Category>Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>email smtp testing development maildev mailhog catch preview web ui</ExtraSearchTerms>
-    <Icon>https://mailcatcher.me/logo.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/mailcatcher-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/mailcatcher.xml</TemplateURL>
     <Screenshot>https://cloud.githubusercontent.com/assets/14028/14093249/4100f904-f598-11e5-936b-e6a396f18e39.png</Screenshot>
     <Maintainer>

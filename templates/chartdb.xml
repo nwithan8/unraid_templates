@@ -21,7 +21,7 @@
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/chartdb-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/chartdb.xml</TemplateURL>
     <Banner>https://chartdb.io/assets/logo-light-Bks3id4h.png</Banner>
-    <Screenshot>https://chartdb.io/assets/employeedb.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/chartdb-screenshot.png</Screenshot>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>

@@ -18,7 +18,7 @@
     <Beta>False</Beta>
     <Category>AI: MediaApp:Photos Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>image picture camera shipping container number alpr</ExtraSearchTerms>
-    <Icon>https://app.parkpow.com/static/images/Icon_ParkPow_100x100.jpg</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/parkpow-icon.jpg</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/parkpow_container_recognizer_snapshot.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

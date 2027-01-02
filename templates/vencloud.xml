@@ -17,7 +17,7 @@
     <Beta>False</Beta>
     <Category>Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>discord vencord settings cloud sync data private</ExtraSearchTerms>
-    <Icon>https://vencord.dev/assets/logo-nav.avif</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/vencloud-icon.avif</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/vencloud.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

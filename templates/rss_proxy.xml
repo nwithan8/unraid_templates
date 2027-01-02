@@ -18,7 +18,7 @@
     <Beta>False</Beta>
     <Category>MediaApp:Other Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>rss feed proxy atom json web html combine</ExtraSearchTerms>
-    <Icon>https://rssproxy.migor.org/assets/rss_icon.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/rss_proxy-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/rss_proxy.xml</TemplateURL>
     <Screenshot>https://raw.githubusercontent.com/damoeb/rss-proxy/master/docs/rssproxy-candidates.png</Screenshot>
     <Maintainer>

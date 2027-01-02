@@ -18,7 +18,7 @@
     <Beta>False</Beta>
     <Category>Network:Messenger MediaApp:Other Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>meshcore mesh map upload</ExtraSearchTerms>
-    <Icon>https://blog.meshcore.io/assets/images/authors/admin.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/meshcore_map_uploader-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/meshcore_map_uploader.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

@@ -22,7 +22,7 @@
     <Beta>False</Beta>
     <Category>AI: Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>ai whisper transcription translation translate subtitles local offline</ExtraSearchTerms>
-    <Icon>https://whishper-docs.pages.dev/_astro/whishper.95d63eeb_Z1IhBUl.webp</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/whishper-icon.webp</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/whishper.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

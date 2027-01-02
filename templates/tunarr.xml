@@ -30,7 +30,7 @@
     <Beta>True</Beta>
     <Category>MediaApp:Video MediaServer:Video Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>Tuner TV Media Video Live Channels HDHomerun Emby Plex Jellyfin IPTV Unraid Nvidia Intel ErsatzTV dizqueTV pseudoTV</ExtraSearchTerms>
-    <Icon>https://tunarr.com/assets/tunarr.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/tunarr-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/tunarr.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

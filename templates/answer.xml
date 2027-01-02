@@ -19,7 +19,7 @@
     <ExtraSearchTerms>apache answer knowledgebase faq support community forum question</ExtraSearchTerms>
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/answer-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/answer.xml</TemplateURL>
-    <Screenshot>https://answer.apache.org/assets/images/profile-laptop@2x-c4b7098e1429603fe6b8409621accf65.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/answer-screenshot.png</Screenshot>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>

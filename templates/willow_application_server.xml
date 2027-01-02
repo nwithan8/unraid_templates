@@ -22,7 +22,7 @@
     <Beta>False</Beta>
     <Category>AI: Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>ai voice assistant llm home automation smart esp32 s3 box willow</ExtraSearchTerms>
-    <Icon>https://heywillow.io/images/favicon.svg</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/willow_application_server-icon.svg</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/willow_application_server.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

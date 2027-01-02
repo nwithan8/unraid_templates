@@ -18,7 +18,7 @@
     <Beta>False</Beta>
     <Category>Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>code bug tracking error jira board</ExtraSearchTerms>
-    <Icon>https://www.bugsink.com/static/images/bugsink-logo.7a9597e724ff.webp</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/bugsink-icon.webp</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/bugsink.xml</TemplateURL>
     <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/bugsink_demo_1.png</Screenshot>
     <Maintainer>

@@ -20,7 +20,7 @@
     <ExtraSearchTerms>traefik auth proxy login security</ExtraSearchTerms>
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/tinyauth-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/tinyauth.xml</TemplateURL>
-    <Screenshot>https://tinyauth.app/tinyauth-dark.png</Screenshot>
+    <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/tinyauth-screenshot.png</Screenshot>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>

@@ -18,7 +18,7 @@
     <Beta>False</Beta>
     <Category>Productivity: Tools: Other: Status:Stable</Category>
     <ExtraSearchTerms>redis database redisinsight redis-stack tools productivity</ExtraSearchTerms>
-    <Icon>https://www.gravatar.com/avatar/d97b18081fdbcb9838acfeaa4335e3d3</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/shared-redis_stack-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/redis_stack.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

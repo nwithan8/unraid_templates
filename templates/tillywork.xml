@@ -20,7 +20,6 @@
     <ExtraSearchTerms>work management project sales crm agile Monday Jira workboard board ticket YouTrack Trello</ExtraSearchTerms>
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/tillywork-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/tillywork.xml</TemplateURL>
-    <Screenshot>https://cdn.tilly.work/TWDemo.gif</Screenshot>
     <Screenshot>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/tillywork_demo.gif</Screenshot>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

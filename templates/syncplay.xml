@@ -17,7 +17,7 @@
     <Beta>False</Beta>
     <Category>MediaApp:Video Other: Status:Stable</Category>
     <ExtraSearchTerms>syncplay sync play watch together plex netflix</ExtraSearchTerms>
-    <Icon>https://syncplay.pl/wp-content/uploads/2019/02/new_syncplay_logo.png</Icon>
+    <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/images/syncplay-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/syncplay.xml</TemplateURL>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>

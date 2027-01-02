@@ -28,14 +28,6 @@
     <ExtraSearchTerms>notifiarr dockwatch docker containers updates notifications images</ExtraSearchTerms>
     <Icon>https://raw.githubusercontent.com/nwithan8/unraid_templates/master/images/dockwatch-icon.png</Icon>
     <TemplateURL>https://raw.githubusercontent.com/nwithan8/unraid_templates/main/templates/dockwatch.xml</TemplateURL>
-    <Screenshot>https://dockwatch.wiki/en/latest/assets/screenshots/interface/overview.png</Screenshot>
-    <Screenshot>https://dockwatch.wiki/en/latest/assets/screenshots/interface/containers.png</Screenshot>
-    <Screenshot>https://dockwatch.wiki/en/latest/assets/screenshots/interface/orphans.png</Screenshot>
-    <Screenshot>https://dockwatch.wiki/en/latest/assets/screenshots/interface/notifications.png</Screenshot>
-    <Screenshot>https://dockwatch.wiki/en/latest/assets/screenshots/interface/settings.png</Screenshot>
-    <Screenshot>https://dockwatch.wiki/en/latest/assets/screenshots/interface/tasks.png</Screenshot>
-    <Screenshot>https://dockwatch.wiki/en/latest/assets/screenshots/interface/commands.png</Screenshot>
-    <Screenshot>https://dockwatch.wiki/en/latest/assets/screenshots/interface/logs.png</Screenshot>
     <Maintainer>
         <WebPage>https://codeberg.org/nwithan8</WebPage>
     </Maintainer>
