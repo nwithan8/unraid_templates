@@ -6,13 +6,13 @@
         "files_to_check": [
             {
                 "file_path": "docker/docker-compose.yml",
-                "commit_hash": "fc081a7afd1e76e5a2b42c96a44151b8c6232ea6",
-                "commit_message": "Share Atlas and ChibiGeo defaults across matching and geocoding\n\nResolve each integration from explicit settings before inheriting a connection. Keep shared keys scoped to ChibiGeo, save host and credential changes together and preserve independent HTTPS controls. Document and test the geocoding opt-out.\n"
+                "commit_hash": "1b8cfe30d1f848e8120fef567f54e8e7f23abe7e",
+                "commit_message": "Make the Immich enrichment match limit configurable (#4210)\n"
             },
             {
                 "file_path": "docker/.env.example",
-                "commit_hash": "fc081a7afd1e76e5a2b42c96a44151b8c6232ea6",
-                "commit_message": "Share Atlas and ChibiGeo defaults across matching and geocoding\n\nResolve each integration from explicit settings before inheriting a connection. Keep shared keys scoped to ChibiGeo, save host and credential changes together and preserve independent HTTPS controls. Document and test the geocoding opt-out.\n"
+                "commit_hash": "152c4fc538139b713a19b2ef5f7738a5c52f4d14",
+                "commit_message": "test: cover Immich scan limit defaults and document workers (#4210)\n"
             }
         ]
     },
@@ -81,8 +81,8 @@
             },
             {
                 "file_path": "docker/gpu/docker-compose.yml",
-                "commit_hash": "e3049b22855519b7fbac0625e810d3c81d5a3b7e",
-                "commit_message": "feat(voice-clone-tune): integrate Inno tuner, improve web ui\n"
+                "commit_hash": "fe01e87a1534c2529cfa96d10b845a7bd54f123e",
+                "commit_message": "feat(docker): add CUDA 13.2 arm64 build option for Jetson Orin (#645)\n\nfeat: add CUDA 13.2 arm64 build option for Jetson Orin"
             }
         ]
     },
@@ -837,8 +837,8 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "3c62f80a478a6bd61000412b5bc71c9b05f11e6d",
-                "commit_message": ""
+                "commit_hash": "1f21cf276fe1fd6c7c70eee6fe6136cc40c29b20",
+                "commit_message": "feat: keep Sonarr and Radarr imports intact when IMDb refreshes fail (#2)\n\nValidate list pages and title mappings before replacing persistent snapshots. Serve complete cached results during temporary outages and return retryable errors when no safe result exists. Allow Sonarr and Radarr to share a configured source through dedicated feeds."
             }
         ]
     },
@@ -931,8 +931,8 @@
         "files_to_check": [
             {
                 "file_path": "docker-compose.yml",
-                "commit_hash": "8bc46fe243ed15fb710dc2bd3c500670f2f9a743",
-                "commit_message": "deploy: bound API rendering and share rate limits\n"
+                "commit_hash": "c5c0d4ff82a4357c88abdc503c3cb711866443b6",
+                "commit_message": "chore: bump redis from 7-alpine to 8-alpine (#73)\n\nBumps redis from 7-alpine to 8-alpine.\n\n---\nupdated-dependencies:\n- dependency-name: redis\n  dependency-version: 8-alpine\n  dependency-type: direct:production\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>"
             },
             {
                 "file_path": ".env.example",
